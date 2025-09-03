@@ -1,0 +1,27 @@
+# 📌 Military Base Communication & Movement Planner  
+
+## 🔹 Project Overview  
+This project simulates a **Military Base Communication and Movement Planner** using Python.  
+It helps visualize base connections and movement routes by applying **graph algorithms** like BFS & DFS.  
+Additionally, **Merge Sort** is used to organize bases alphabetically.  
+
+The program includes:  
+- An **auto demo mode** (predefined bases + connections).  
+- An **interactive mode** where users can add bases, connect them, and search routes dynamically.  
+
+---
+
+## 🔹 Features  
+✔ Add multiple military bases  
+✔ Connect bases with communication links  
+✔ Display all base connections  
+✔ Find communication path using **BFS (Breadth-First Search)**  
+✔ Find route using **DFS (Depth-First Search)**  
+✔ Sort bases alphabetically using **Merge Sort**  
+✔ Interactive **command-based system**  
+
+---
+
+## 🔹 Example Output  
+
+**Connections:**  
